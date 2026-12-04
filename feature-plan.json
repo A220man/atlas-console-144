@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "current_feature": "contrast-aa-threshold",
+  "features": [
+    {
+      "id": "contrast-aa-threshold",
+      "title": "Contrast ratio AA threshold boundary test",
+      "status": "done",
+      "acceptance": [
+        "Test passes for normal text with contrast ratio >= 4.5",
+        "Test fails for normal text with contrast ratio < 4.5",
+        "Two test cases straddle the 4.5 threshold: one passing, one failing"
+      ],
+      "implementation": ["atlas_contrast.py"],
+      "tests": ["tests/test_contrast.py"]
+    }
+  ]
+}
